@@ -111,4 +111,6 @@ AfterHours features a dynamic **Night Mode** that changes the entire atmosphere 
 *  Pranjal
 *  Adarsh Dubey
 
-Deployment Link: https://stellular-nougat-bc4b9f.netlify.app/
+Deployment Links:
+* For Anonymous use:  https://stellular-nougat-bc4b9f.netlify.app/
+* For user login use: https://delicate-puppy-c49ea4.netlify.app/
